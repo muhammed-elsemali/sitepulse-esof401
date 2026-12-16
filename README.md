@@ -1,6 +1,6 @@
 # SitePulse
 
-[![CI/CD](https://github.com/muhammed-elsemali/sitepulse/actions/workflows/ci-cd.yml/badge.svg)](https://github.com/muhammed-elsemali/sitepulse/actions/workflows/ci-cd.yml)
+[![CI/CD](https://github.com/muhammed-elsemali/sitepulse-esof401/actions/workflows/ci-cd.yml/badge.svg)](https://github.com/muhammed-elsemali/sitepulse-esof401/actions/workflows/ci-cd.yml)
 
 **SitePulse is a small website uptime monitor.** You give it a list of websites; it visits each one every few seconds and records whether the site is **up**, **slow** or **down**, and how long it took to answer.
 
@@ -62,8 +62,8 @@ Interactive API docs: <http://localhost:8000/docs>
 
 ```bash
 # 1. Get the code
-git clone https://github.com/muhammed-elsemali/sitepulse.git
-cd sitepulse
+git clone https://github.com/muhammed-elsemali/sitepulse-esof401.git
+cd sitepulse-esof401
 
 # 2. (Optional) set your own Grafana password
 cp .env.example .env
